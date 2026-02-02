@@ -1,0 +1,64 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Compiled / Build
+*.o
+*.obj
+*.exe
+*.out
+*.class
+*.jar
+*.war
+*.dll
+*.so
+
+# C/C++
+*.a
+*.lib
+*.dSYM/
+*.i
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Java
+*.class
+*.log
+*.ctxt
+
+# MATLAB
+*.asv
+*.m~
+*.mat
+*.fig
+*.mlx
+.slxc
+*.slx.r*
+
+# LaTeX
+*.aux
+*.log
+*.toc
+*.out
+*.synctex.gz
+
+# VSCode / IDE
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.rar
